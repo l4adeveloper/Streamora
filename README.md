@@ -7,6 +7,7 @@ Chat workspace dùng DynamoDB; chat cuộc họp giữ trong RAM. Xem [bàn giao
 Ghi hình cuộc họp dùng IVS ghi trực tiếp vào S3; backend chỉ xử lý các chất lượng
 và phụ đề sau khi bản ghi hoàn tất. Xem [cấu hình ghi hình trên AWS Console](backend/docs/recording-aws-console.md)
 để dùng bucket có sẵn. Chỉ luồng thu bản ghi không cần SQS/EventBridge; các luồng cũ giữ nguyên.
+Demo[(https://www.youtube.com/watch?v=QnWyH0NQgac)]
 
 ## 1. Chạy local
 
